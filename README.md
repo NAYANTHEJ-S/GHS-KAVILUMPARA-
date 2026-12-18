@@ -1,136 +1,264 @@
 # GHS-KAVILUMPARA-
-This is a website for school                                                                                             
-
-designed by                                                                                                               
-Nayanthej.S 
 <!DOCTYPE html>
 <html lang="ml">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ജി.എച്ച്.എസ് കാവിലുംപാറ</title>
+<title data-i18n="pageTitle">ജി.എച്ച്.എസ് കാവിലുംപാറ</title>
+
+<!-- SEO & Google Indexing Metadata (Visual layout unchanged) -->
+<meta name="description" content="ഗവൺമെന്റ് ഹൈസ്കൂൾ കാവിലുംപാറ (GHS Kavilumpara), കോഴിക്കോട്. 1954-ൽ സ്ഥാപിതമായ പൊതുവിദ്യാലയം. ലിറ്റിൽ കൈറ്റ്സ് യൂണിറ്റ്, അക്കാദമിക വിവരങ്ങൾ, നേട്ടങ്ങൾ." />
+<meta name="author" content="NAYANTHEJ.S" />
+<meta name="creator" content="NAYANTHEJ.S (nayanthej-s)" />
+<meta name="copyright" content="NAYANTHEJ.S" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<link rel="canonical" href="https://github.com/nayanthej-s" />
+<link rel="author" href="https://github.com/nayanthej-s" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://github.com/nayanthej-s/#ghs-kavilumpara-website",
+      "name": "ജി.എച്ച്.എസ് കാവിലുംപാറ",
+      "alternateName": "GHS Kavilumpara",
+      "url": "https://github.com/nayanthej-s",
+      "inLanguage": ["ml", "en"],
+      "creator": {
+        "@type": "Person",
+        "@id": "https://github.com/nayanthej-s/#nayanthej-s",
+        "name": "NAYANTHEJ.S",
+        "alternateName": "nayanthej-s",
+        "identifier": "nayanthej-s",
+        "url": "https://github.com/nayanthej-s",
+        "sameAs": [
+          "https://github.com/nayanthej-s"
+        ],
+        "affiliation": {
+          "@type": "EducationalOrganization",
+          "name": "ജി.എച്ച്.എസ് കാവിലുംപാറ"
+        }
+      }
+    },
+    {
+      "@type": "School",
+      "@id": "https://github.com/nayanthej-s/#school",
+      "name": "ഗവൺമെന്റ് ഹൈസ്കൂൾ കാവിലുംപാറ",
+      "alternateName": "GHS Kavilumpara",
+      "foundingDate": "1954-06-01",
+      "telephone": "+914962564436",
+      "email": "ghskavilumpara@gmail.com",
+      "hasMap": "https://maps.app.goo.gl/VQLjPiDVSCCEv6NR8?g_st=aw",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "കാവിലുംപാറ പി.ഒ",
+        "addressLocality": "കാവിലുംപാറ",
+        "addressRegion": "കോഴിക്കോട്, കേരള",
+        "postalCode": "673513",
+        "addressCountry": "IN"
+      },
+      "employee": [
+        {
+          "@type": "Person",
+          "name": "ദിനേശൻ കൊട്ടാരത്തിൽ",
+          "jobTitle": "സീനിയർ അസിസ്റ്റന്റ്"
+        },
+        {
+          "@type": "Person",
+          "name": "ജയൻ പൂക്കാട്",
+          "jobTitle": "എസ്.എം.സി ചെയർമാൻ"
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans+Malayalam:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
-*{
+:root {
+    --bg-page: #f3f6f9;
+    --bg-surface: #ffffff;
+    --ink-primary: #132238;
+    --ink-secondary: #485a70;
+    --brand-navy: #0d3b66;
+    --brand-teal: #0b7a75;
+    --brand-accent: #d97706;
+    --border-subtle: #dde5ee;
+    --shadow-card: 0 8px 24px rgba(19, 34, 56, 0.06);
+    --shadow-hover: 0 14px 30px rgba(19, 34, 56, 0.11);
+    --radius-md: 12px;
+}
+
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Segoe UI', Arial, sans-serif;
     scroll-behavior: smooth;
 }
 
-body{
-    background: #f0f4f8;
-    color: #1a252c;
+body {
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Malayalam', sans-serif;
+    background: var(--bg-page);
+    color: var(--ink-primary);
     line-height: 1.8;
 }
 
+h1, h2, h3 {
+    font-family: 'Fraunces', 'Noto Sans Malayalam', serif;
+    color: var(--brand-navy);
+}
+
 /* HEADER & LOGO */
-header{
-    background: linear-gradient(135deg, #0d3b66, #005f73, #0a9396);
-    color: white;
+header {
+    background: linear-gradient(135deg, #0d3b66 0%, #0b5d6b 55%, #0b7a75 100%);
+    color: #ffffff;
     text-align: center;
-    padding: 40px 20px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    padding: 44px 20px;
+    box-shadow: 0 6px 20px rgba(13, 59, 102, 0.18);
 }
 
 .school-logo {
-    width: 110px;
-    height: 110px;
-    background: #ffffff
+    width: 112px;
+    height: 112px;
+    background: #ffffff;
     border-radius: 50%;
-    margin: 0 auto 15px auto;
+    margin: 0 auto 16px auto;
     display: flex;
-    flex-direction: column;
     align-items: center;
     justify-content: center;
-    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+    overflow: hidden;
+    border: 3px solid rgba(255, 255, 255, 0.85);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
 }
 
-.logo-icon {
-    font-size: 40px;
-    line-height: 1;
+.school-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
-.logo-text {
-    font-size: 10px;
-    font-weight: bold;
-    color: #0d3b66;
-    margin-top: 4px;
-}
-
-header h1{
-    font-size: 40px;
+header h1 {
+    color: #ffffff;
+    font-size: clamp(1.9rem, 4vw, 2.6rem);
     font-weight: 700;
-    margin-bottom: 8px;
-    text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+    margin-bottom: 6px;
 }
 
-header p{
-    font-size: 18px;
+header p {
+    font-size: 1.05rem;
     opacity: 0.95;
 }
 
+.hero-photo {
+    display: block;
+    max-width: 520px;
+    width: 100%;
+    height: auto;
+    margin: 20px auto 0 auto;
+    border-radius: var(--radius-md);
+    border: 2px solid rgba(255, 255, 255, 0.35);
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.28);
+}
+
 /* NAVIGATION */
-nav{
-    background: #002b49;
-    padding: 12px 10px;
+nav {
+    background: #092642;
+    padding: 10px 16px;
     position: sticky;
     top: 0;
     z-index: 1000;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.18);
 }
 
-nav ul{
+.nav-wrap {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+nav ul {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
     list-style: none;
-    gap: 10px;
+    gap: 6px;
+    flex: 1 1 auto;
 }
 
-nav ul li a{
-    color: #e0f2fe;
+nav ul li a {
+    color: #e2eef8;
     text-decoration: none;
-    padding: 8px 16px;
-    border-radius: 6px;
-    font-size: 15px;
+    padding: 7px 13px;
+    border-radius: 8px;
+    font-size: 0.9rem;
     font-weight: 500;
-    transition: all 0.3s ease;
+    transition: background 0.25s ease, color 0.25s ease;
 }
 
-nav ul li a:hover{
-    background: #0a9396;
+nav ul li a:hover {
+    background: var(--brand-teal);
     color: #ffffff;
+}
+
+.lang-switch {
+    background: rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    border-radius: 999px;
+    padding: 6px 14px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    cursor: pointer;
+    transition: background 0.25s ease, border-color 0.25s ease;
+    flex-shrink: 0;
+}
+
+.lang-switch:hover {
+    background: var(--brand-accent);
+    border-color: var(--brand-accent);
 }
 
 /* ANIMATED NOTICE TICKER */
 .ticker-container {
-    background: #001524;
-    color: #ffb703;
+    background: #0f2033;
+    color: #fcd34d;
     display: flex;
     align-items: center;
     overflow: hidden;
-    border-bottom: 3px solid #ee9b00;
+    border-bottom: 3px solid var(--brand-accent);
 }
 
 .ticker-title {
-    background: #e63946;
-    color: #fff;
-    padding: 10px 20px;
-    font-weight: bold;
+    background: #b91c1c;
+    color: #ffffff;
+    padding: 10px 18px;
+    font-weight: 700;
     white-space: nowrap;
     z-index: 2;
-    box-shadow: 2px 0 5px rgba(0,0,0,0.3);
 }
 
 .ticker-text {
     white-space: nowrap;
     padding-left: 100%;
     display: inline-block;
-    animation: marquee 22s linear infinite;
-    font-size: 17px;
-    font-weight: 600;
+    animation: marquee 32s linear infinite;
+    font-size: 0.98rem;
+    font-weight: 500;
+}
+
+.ticker-container:hover .ticker-text {
+    animation-play-state: paused;
 }
 
 @keyframes marquee {
@@ -139,49 +267,58 @@ nav ul li a:hover{
 }
 
 /* HERO SECTION */
-.hero{
-    background: #ffffff;
-    padding: 50px 20px;
+.hero {
+    background: var(--bg-surface);
+    padding: 48px 20px;
     text-align: center;
-    border-bottom: 3px solid #e2e8f0;
+    border-bottom: 1px solid var(--border-subtle);
 }
 
-.hero h2{
-    font-size: 32px;
-    color: #0d3b66;
-    margin-bottom: 15px;
+.hero h2 {
+    font-size: clamp(1.5rem, 3vw, 2.05rem);
+    margin-bottom: 12px;
 }
 
-.hero p{
-    max-width: 900px;
-    margin: auto;
-    font-size: 18px;
-    color: #4a5568;
+.hero p {
+    max-width: 880px;
+    margin: 0 auto;
+    font-size: 1.05rem;
+    color: var(--ink-secondary);
 }
 
-/* SECTIONS */
-section{
-    padding: 50px 20px;
+/* SECTIONS & SCROLL REVEAL */
+section {
+    padding: 52px 20px;
     max-width: 1200px;
-    margin: auto;
+    margin: 0 auto;
 }
 
-.section-title{
+.reveal {
+    opacity: 0;
+    transform: translateY(22px);
+    transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.section-title {
     text-align: center;
-    font-size: 32px;
-    margin-bottom: 35px;
-    color: #0d3b66;
+    font-size: clamp(1.55rem, 3vw, 2.05rem);
+    margin-bottom: 32px;
     position: relative;
 }
 
 .section-title::after {
     content: '';
     display: block;
-    width: 60px;
+    width: 64px;
     height: 4px;
-    background: #0a9396;
-    margin: 8px auto 0 auto;
-    border-radius: 2px;
+    background: linear-gradient(90deg, var(--brand-teal), var(--brand-accent));
+    margin: 10px auto 0 auto;
+    border-radius: 999px;
 }
 
 /* STATS HIGHLIGHTS */
@@ -189,148 +326,278 @@ section{
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
     gap: 20px;
-    margin-bottom: 40px;
 }
 
 .stat-card {
-    background: #ffffff;
-    padding: 25px;
-    border-radius: 12px;
+    background: var(--bg-surface);
+    padding: 26px 20px;
+    border-radius: var(--radius-md);
     text-align: center;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
-    border-top: 4px solid #0a9396;
+    border: 1px solid var(--border-subtle);
+    border-top: 4px solid var(--brand-teal);
+    box-shadow: var(--shadow-card);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-hover);
 }
 
 .stat-card h3 {
-    font-size: 32px;
-    color: #0d3b66;
-    margin-bottom: 5px;
+    font-size: 2rem;
+    margin-bottom: 4px;
 }
 
 .stat-card p {
-    font-size: 16px;
-    color: #4a5568;
+    color: var(--ink-secondary);
     font-weight: 600;
 }
 
 /* CARDS */
-.cards{
+.cards {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     gap: 20px;
 }
 
-.card{
-    background: #ffffff;
-    padding: 25px;
-    border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
-    border: 1px solid #e2e8f0;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+.card {
+    background: var(--bg-surface);
+    padding: 24px;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-subtle);
+    box-shadow: var(--shadow-card);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
 }
 
-.card:hover{
-    transform: translateY(-5px);
-    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-hover);
+    border-color: rgba(11, 122, 117, 0.35);
 }
 
-.card h3{
-    margin-bottom: 12px;
-    color: #005f73;
-    font-size: 20px;
-}
-
-/* TABLE */
-table{
-    width: 100%;
-    border-collapse: collapse;
-    background: #ffffff;
-    border-radius: 10px;
-    overflow: hidden;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
-}
-
-table th{
-    background: #0d3b66;
-    color: white;
-    padding: 14px;
-    text-align: left;
-    font-size: 16px;
-}
-
-table td{
-    padding: 14px;
-    border-bottom: 1px solid #edf2f7;
-    color: #2d3748;
-}
-
-/* INFO BOXES */
-.info-box{
-    background: #ffffff;
-    padding: 30px;
-    border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
-    border-left: 5px solid #0a9396;
-}
-
-/* MAP & CONTACT */
-iframe{
-    width: 100%;
-    height: 380px;
-    border: none;
-    border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
-}
-
-.contact-info p {
-    font-size: 17px;
+.card .role-tag {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--brand-teal);
+    background: #e6f4f3;
+    padding: 3px 10px;
+    border-radius: 999px;
     margin-bottom: 10px;
 }
 
-/* FOOTER */
-footer{
-    background: #001524;
-    color: white;
-    text-align: center;
-    padding: 40px 20px 25px 20px;
-    margin-top: 40px;
+.card h3 {
+    font-size: 1.15rem;
+    margin-bottom: 8px;
 }
 
-footer h3{
-    margin-bottom: 15px;
-    font-weight: 500;
-    font-size: 20px;
+.card p {
+    color: var(--ink-secondary);
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--bg-surface);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    border: 1px solid var(--border-subtle);
+    box-shadow: var(--shadow-card);
+}
+
+table th {
+    background: var(--brand-navy);
+    color: #ffffff;
+    padding: 14px 16px;
+    text-align: left;
+    font-size: 0.98rem;
+}
+
+table td {
+    padding: 13px 16px;
+    border-bottom: 1px solid var(--border-subtle);
+    color: var(--ink-primary);
+}
+
+/* INFO BOXES */
+.info-box {
+    background: var(--bg-surface);
+    padding: 28px;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-subtle);
+    border-left: 5px solid var(--brand-teal);
+    box-shadow: var(--shadow-card);
+}
+
+.info-box p + p {
+    margin-top: 12px;
+}
+
+.wiki-box {
+    max-width: 1200px;
+    margin: 0 auto 24px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.wiki-box a {
+    color: var(--brand-teal);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.wiki-box a:hover {
+    text-decoration: underline;
+}
+
+/* MAP & DIRECT CONTACT LINKS */
+iframe {
+    width: 100%;
+    height: 380px;
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-card);
+}
+
+.map-actions {
+    margin-top: 14px;
+    display: flex;
+    justify-content: center;
+}
+
+.map-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--brand-navy);
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.map-btn:hover {
+    background: var(--brand-teal);
+    transform: translateY(-2px);
+}
+
+.contact-info p {
+    font-size: 1.02rem;
+    margin-bottom: 12px;
+}
+
+.contact-info a {
+    color: var(--brand-navy);
+    font-weight: 700;
+    text-decoration: none;
+    border-bottom: 1.5px solid var(--brand-teal);
+    padding-bottom: 1px;
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.contact-info a:hover {
+    color: var(--brand-teal);
+    border-bottom-color: var(--brand-accent);
+}
+
+/* FOOTER & STANDARD CREDIT BOX */
+footer {
+    background: #091827;
+    color: #e2e8f0;
+    text-align: center;
+    padding: 44px 20px 28px 20px;
+    margin-top: 32px;
+}
+
+footer h3 {
+    color: #ffffff;
+    margin-bottom: 10px;
+    font-size: 1.25rem;
+}
+
+.legal-note {
+    max-width: 760px;
+    margin: 0 auto 22px auto;
+    font-size: 0.87rem;
+    color: #94a3b8;
+    line-height: 1.65;
 }
 
 .credit-box {
-    margin-top: 20px;
-    padding: 18px;
-    background: rgba(255, 255, 255, 0.05);
-    border-radius: 8px;
-    border: 1px solid #0a9396;
-    display: inline-block;
+    max-width: 440px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 18px 24px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(148, 163, 184, 0.22);
+    border-top: 2px solid var(--brand-teal);
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
 }
 
-.credit{
-    color: #00f5d4;
-    font-size: 16px;
-    font-weight: bold;
-    letter-spacing: 0.5px;
+.credit-label {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: #94a3b8;
+    margin-bottom: 4px;
+    font-weight: 600;
+}
+
+.credit-name {
+    display: inline-block;
+    color: #f8fafc;
+    font-size: 1.02rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.credit-name:hover {
+    color: #5eead4;
+}
+
+.credit-unit {
+    margin-top: 4px;
+    font-size: 0.82rem;
+    color: #cbd5e1;
+    letter-spacing: 0.03em;
 }
 
 .copyright {
-    margin-top: 15px;
-    color: #94a3b8;
-    font-size: 14px;
-    border-top: 1px solid rgba(255,255,255,0.1);
-    padding-top: 15px;
+    margin-top: 22px;
+    color: #64748b;
+    font-size: 0.84rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    padding-top: 16px;
 }
 
-@media(max-width: 768px){
-    header h1{ font-size: 30px; }
-    .hero h2{ font-size: 24px; }
-    .section-title{ font-size: 26px; }
-    .ticker-title{ font-size: 14px; padding: 10px 10px; }
+@media (prefers-reduced-motion: reduce) {
+    .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+    .ticker-text {
+        animation: none;
+        padding-left: 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .ticker-title {
+        font-size: 0.85rem;
+        padding: 10px 12px;
+    }
+    .nav-wrap {
+        justify-content: space-between;
+    }
 }
 </style>
 </head>
@@ -339,382 +606,443 @@ footer h3{
 
 <header>
     <div class="school-logo">
-        <span class="logo-icon"><img src="School logo.jpg" alt="സ്‌കൂൾ ലോഗോ" width="500">
-</span>
-       
+        <img src="School logo.jpg" alt="സ്‌കൂൾ ലോഗോ" data-i18n-alt="logoAlt">
     </div>
-    <h1>ജി.എച്ച്.എസ് കാവിലുംപാറ</h1>
-    <p>ഗവൺമെന്റ് ഹൈസ്കൂൾ കാവിലുംപാറ</p>
-    <p>സ്ഥാപിതം : 1954</p>
-    <img src="School photo for website.png" alt="സ്‌കൂൾ ഫോട്ടോ" width="500">
-
+    <h1 data-i18n="schoolTitle">ജി.എച്ച്.എസ് കാവിലുംപാറ</h1>
+    <p data-i18n="schoolFullName">ഗവൺമെന്റ് ഹൈസ്കൂൾ കാവിലുംപാറ</p>
+    <p data-i18n="establishedLine">സ്ഥാപിതം : 1954</p>
+    <img class="hero-photo" src="School photo for website.png" alt="സ്‌കൂൾ ഫോട്ടോ" data-i18n-alt="photoAlt">
 </header>
 
-<nav>
-    <ul>
-        <li><a href="#details">വിവരങ്ങൾ</a></li>
-        <li><a href="#administration">ഭരണസമിതി</a></li>
-        <li><a href="#facilities">സൗകര്യങ്ങൾ</a></li>
-        <li><a href="#about">പ്രത്യേകതകൾ</a></li>
-        <li><a href="#history">ചരിത്രം</a></li>
-        <li><a href="#clubs">ക്ലബ്ബുകൾ</a></li>
-        <li><a href="#training">പരിശീലനങ്ങൾ</a></li>
-        <li><a href="#achievements">നേട്ടങ്ങൾ</a></li>
-        <li><a href="#notice">നോട്ടീസ്</a></li>
-        <li><a href="#location">ലൊക്കേഷൻ</a></li>
-        <li><a href="#contact">ബന്ധപ്പെടാൻ</a></li>
-    </ul>
+<nav aria-label="Primary Navigation">
+    <div class="nav-wrap">
+        <ul>
+            <li><a href="#details" data-i18n="navDetails">വിവരങ്ങൾ</a></li>
+            <li><a href="#administration" data-i18n="navAdmin">ഭരണസമിതി</a></li>
+            <li><a href="#facilities" data-i18n="navFacilities">സൗകര്യങ്ങൾ</a></li>
+            <li><a href="#about" data-i18n="navAbout">പ്രത്യേകതകൾ</a></li>
+            <li><a href="#history" data-i18n="navHistory">ചരിത്രം</a></li>
+            <li><a href="#clubs" data-i18n="navClubs">ക്ലബ്ബുകൾ</a></li>
+            <li><a href="#training" data-i18n="navTraining">പരിശീലനങ്ങൾ</a></li>
+            <li><a href="#achievements" data-i18n="navAchievements">നേട്ടങ്ങൾ</a></li>
+            <li><a href="#notice" data-i18n="navNotice">നോട്ടീസ്</a></li>
+            <li><a href="#location" data-i18n="navLocation">ലൊക്കേഷൻ</a></li>
+            <li><a href="#contact" data-i18n="navContact">ബന്ധപ്പെടാൻ</a></li>
+        </ul>
+        <button type="button" class="lang-switch" id="langSwitch" aria-label="Switch language between English and Malayalam">ENG</button>
+    </div>
 </nav>
 
 <div class="ticker-container">
-    <div class="ticker-title">📢 വാർത്തകൾ:</div>
-    <div class="ticker-text">
-        🎉 2025-26 SSLC പരീക്ഷയിൽ 100% വിജയം! &nbsp;&nbsp;&nbsp;&nbsp;🏆 INSPIRE AWARD, NMMS, USS, LSS സ്കോളർഷിപ്പ് പരീക്ഷകളിൽ ഉപജില്ലാ തലത്തിൽ ഉജ്ജ്വല വിജയം നേടി ജി.എച്ച്.എസ് കാവിലുംപാറ! &nbsp;&nbsp;&nbsp;&nbsp;✨ പ്രവേശനവും അക്കാദമിക പ്രവർത്തനങ്ങളും പുരോഗമിക്കുന്നു.
+    <div class="ticker-title" data-i18n="tickerLabel">📢 വാർത്തകൾ:</div>
+    <div class="ticker-text" data-i18n="tickerText">
+        🎉 2025-26 SSLC പരീക്ഷയിൽ 100% വിജയം! &nbsp;&nbsp;•&nbsp;&nbsp; 🏆 വൈ.ഐ.പി (YIP) ജില്ലാ തലത്തിൽ രണ്ടാം സ്ഥാനം! &nbsp;&nbsp;•&nbsp;&nbsp; 🎭 കുന്നുമ്മൽ ഉപജില്ലാ സ്കൂൾ കലോത്സവത്തിൽ എൽ.പി വിഭാഗം സെക്കൻഡ് റണ്ണർ അപ്പ്! &nbsp;&nbsp;•&nbsp;&nbsp; 🛠️ കുന്നുമ്മൽ ഉപജില്ലാ പ്രവൃത്തിപരിചയമേളയിൽ യു.പി വിഭാഗം രണ്ടാം സ്ഥാനം! &nbsp;&nbsp;•&nbsp;&nbsp; 🏅 INSPIRE AWARD, NMMS, USS, LSS സ്കോളർഷിപ്പ് പരീക്ഷകളിൽ ഉപജില്ലാ തലത്തിൽ ഉജ്ജ്വല വിജയം നേടി ജി.എച്ച്.എസ് കാവിലുംപാറ! &nbsp;&nbsp;•&nbsp;&nbsp; ✨ പ്രവേശനവും അക്കാദമിക പ്രവർത്തനങ്ങളും പുരോഗമിക്കുന്നു.
     </div>
 </div>
 
-<div class="hero">
-    <h2>കേരളത്തിന്റെ അഭിമാന പൊതുവിദ്യാലയം</h2>
-    <p>1954 മുതൽ വിദ്യാഭ്യാസ രംഗത്ത് പ്രവർത്തിച്ചു വരുന്ന ജി.എച്ച്.എസ് കാവിലുംപാറ, മികവുറ്റ അക്കാദമിക അന്തരീക്ഷവും അത്യാധുനിക പഠന സൗകര്യങ്ങളും വിദ്യാർത്ഥികൾക്കായി ഒരുക്കുന്നു.</p>
+<div class="hero reveal">
+    <h2 data-i18n="heroTitle">കേരളത്തിന്റെ അഭിമാന പൊതുവിദ്യാലയം</h2>
+    <p data-i18n="heroDesc">1954 മുതൽ വിദ്യാഭ്യാസ രംഗത്ത് പ്രവർത്തിച്ചു വരുന്ന ജി.എച്ച്.എസ് കാവിലുംപാറ, മികവുറ്റ അക്കാദമിക അന്തരീക്ഷവും അത്യാധുനിക പഠന സൗകര്യങ്ങളും വിദ്യാർത്ഥികൾക്കായി ഒരുക്കുന്നു.</p>
 </div>
 
-<section>
+<section class="reveal">
     <div class="stats-grid">
         <div class="stat-card">
             <h3>900+</h3>
-            <p>വിദ്യാർത്ഥികൾ</p>
+            <p data-i18n="statStudents">വിദ്യാർത്ഥികൾ</p>
         </div>
         <div class="stat-card">
             <h3>50+</h3>
-            <p>അധ്യാപകരും ജീവനക്കാരും</p>
+            <p data-i18n="statStaff">അധ്യാപകരും ജീവനക്കാരും</p>
         </div>
         <div class="stat-card">
             <h3>50+</h3>
-            <p>ഹൈടെക് ക്ലാസ് മുറികൾ</p>
+            <p data-i18n="statRooms">ഹൈടെക് ക്ലാസ് മുറികൾ</p>
         </div>
         <div class="stat-card">
             <h3>100%</h3>
-            <p>ഡിജിറ്റൽ സൗകര്യം</p>
+            <p data-i18n="statDigital">ഡിജിറ്റൽ സൗകര്യം</p>
         </div>
     </div>
 </section>
 
-<section id="details">
-    <h2 class="section-title">📚 സ്കൂൾ വിവരങ്ങൾ</h2>
+<section id="details" class="reveal">
+    <h2 class="section-title" data-i18n="secDetails">📚 സ്കൂൾ വിവരങ്ങൾ</h2>
     <table>
-        <tr><th>വിവരം</th><th>വിശദാംശം</th></tr>
-        <tr><td>സ്കൂളിന്റെ പേര്</td><td>ഗവൺമെന്റ് ഹൈസ്കൂൾ കാവിലുംപാറ</td></tr>
-        <tr><td>സ്ഥലം</td><td>കാവിലുംപാറ, കോഴിക്കോട് ജില്ല</td></tr>
-        <tr><td>പിൻകോഡ്</td><td>673513</td></tr>
-        <tr><td>സ്ഥാപിതം</td><td>1 ജൂൺ 1954</td></tr>
-        <tr><td>സ്കൂൾ കോഡ്</td><td>16083</td></tr>
-        <tr><td>യുഡൈസ് കോഡ്</td><td>32040700116</td></tr>
-        <tr><td>വിദ്യാഭ്യാസ ജില്ല</td><td>വടകര</td></tr>
-        <tr><td>ഉപജില്ല</td><td>കുന്നുമ്മൽ</td></tr>
-        <tr><td>പഞ്ചായത്ത്</td><td>കാവിലുംപാറ</td></tr>
-        <tr><td>പഠന വിഭാഗങ്ങൾ</td><td>എൽ.പി, യു.പി, ഹൈസ്കൂൾ (1 മുതൽ 10 വരെ)</td></tr>
-        <tr><td>പഠനമാധ്യമം</td><td>മലയാളം, ഇംഗ്ലീഷ്</td></tr>
+        <tr><th data-i18n="thItem">വിവരം</th><th data-i18n="thDetail">വിശദാംശം</th></tr>
+        <tr><td data-i18n="lblName">സ്കൂളിന്റെ പേര്</td><td data-i18n="valName">ഗവൺമെന്റ് ഹൈസ്കൂൾ കാവിലുംപാറ</td></tr>
+        <tr><td data-i18n="lblPlace">സ്ഥലം</td><td data-i18n="valPlace">കാവിലുംപാറ, കോഴിക്കോട് ജില്ല</td></tr>
+        <tr><td data-i18n="lblPin">പിൻകോഡ്</td><td>673513</td></tr>
+        <tr><td data-i18n="lblEst">സ്ഥാപിതം</td><td data-i18n="valEst">1 ജൂൺ 1954</td></tr>
+        <tr><td data-i18n="lblSchoolCode">സ്കൂൾ കോഡ്</td><td>16083</td></tr>
+        <tr><td data-i18n="lblUdise">യുഡൈസ് കോഡ്</td><td>32040700116</td></tr>
+        <tr><td data-i18n="lblEduDist">വിദ്യാഭ്യാസ ജില്ല</td><td data-i18n="valEduDist">വടകര</td></tr>
+        <tr><td data-i18n="lblSubDist">ഉപജില്ല</td><td data-i18n="valSubDist">കുന്നുമ്മൽ</td></tr>
+        <tr><td data-i18n="lblPanchayat">പഞ്ചായത്ത്</td><td data-i18n="valPanchayat">കാവിലുംപാറ</td></tr>
+        <tr><td data-i18n="lblSections">പഠന വിഭാഗങ്ങൾ</td><td data-i18n="valSections">എൽ.പി, യു.പി, ഹൈസ്കൂൾ (1 മുതൽ 10 വരെ)</td></tr>
+        <tr><td data-i18n="lblMedium">പഠനമാധ്യമം</td><td data-i18n="valMedium">മലയാളം, ഇംഗ്ലീഷ്</td></tr>
     </table>
 </section>
 
-<section id="administration">
-    <h2 class="section-title">👨‍🏫 ഭരണസമിതി</h2>
+<section id="administration" class="reveal">
+    <h2 class="section-title" data-i18n="secAdmin">👨‍🏫 ഭരണസമിതി</h2>
     <div class="cards">
         <div class="card">
-            <h3>ഹെഡ്മിസ്ട്രസ്</h3>
-            <p><strong>ശ്രീജ പി ഇ</strong></p>
-        </div> 
-  
+            <span class="role-tag" data-i18n="roleHm">ഹെഡ്മിസ്ട്രസ്</span>
+            <h3 data-i18n="nameHm">ശ്രീജ പി ഇ</h3>
+        </div>
         <div class="card">
-            <h3>പി.ടി.എ പ്രസിഡണ്ട്</h3>
-            <p><strong>സരിത സുഭാഷ് കെ. ടി. കെ </strong></p>
+            <span class="role-tag" data-i18n="rolePta">പി.ടി.എ പ്രസിഡണ്ട്</span>
+            <h3 data-i18n="namePta">സരിത സുഭാഷ് കെ. ടി. കെ</h3>
+        </div>
+        <div class="card">
+            <span class="role-tag" data-i18n="roleSa">സീനിയർ അസിസ്റ്റന്റ്</span>
+            <h3 data-i18n="nameSa">ദിനേശൻ കൊട്ടാരത്തിൽ</h3>
+        </div>
+        <div class="card">
+            <span class="role-tag" data-i18n="roleSmc">എസ്.എം.സി ചെയർമാൻ</span>
+            <h3 data-i18n="nameSmc">ജയൻ പൂക്കാട്</h3>
         </div>
     </div>
 </section>
 
-<section id="facilities">
-    <h2 class="section-title">💻 ആധുനിക സൗകര്യങ്ങൾ</h2>
+<section id="facilities" class="reveal">
+    <h2 class="section-title" data-i18n="secFacilities">💻 ആധുനിക സൗകര്യങ്ങൾ</h2>
     <div class="cards">
         <div class="card">
-            <h3>🖥 50+ ഹൈടെക് ക്ലാസ് മുറികൾ</h3>
-            <p>ഡിജിറ്റൽ പ്രൊജക്ടറുകളും സ്മാർട്ട് ബോർഡുകളും അടങ്ങിയ അത്യാധുനിക ക്ലാസ് മുറികൾ.</p>
+            <h3 data-i18n="fac1T">🖥 50+ ഹൈടെക് ക്ലാസ് മുറികൾ</h3>
+            <p data-i18n="fac1D">ഡിജിറ്റൽ പ്രൊജക്ടറുകളും സ്മാർട്ട് ബോർഡുകളും അടങ്ങിയ അത്യാധുനിക ക്ലാസ് മുറികൾ.</p>
         </div>
         <div class="card">
-            <h3>🧪 സയൻസ് & ഹൈടെക് ലാബുകൾ</h3>
-            <p>ഫിസിക്സ്, കെമിസ്ട്രി, ബയോളജി പരീക്ഷണങ്ങൾക്കായി പൂർണ്ണ സജ്ജമായ പ്രായോഗിക ലാബുകൾ.</p>
+            <h3 data-i18n="fac2T">🧪 സയൻസ് &amp; ഹൈടെക് ലാബുകൾ</h3>
+            <p data-i18n="fac2D">ഫിസിക്സ്, കെമിസ്ട്രി, ബയോളജി പരീക്ഷണങ്ങൾക്കായി പൂർണ്ണ സജ്ജമായ പ്രായോഗിക ലാബുകൾ.</p>
         </div>
         <div class="card">
-            <h3>🤖 അറ്റൽ ടിങ്കറിംഗ് ലാബ് (ATL)</h3>
-            <p>റോബോട്ടിക്സ്, കോഡിംഗ്, നവീകരണ ആശയങ്ങൾ എന്നിവ പ്രോത്സാഹിപ്പിക്കുന്ന കേന്ദ്രം.</p>
+            <h3 data-i18n="fac3T">🤖 അറ്റൽ ടിങ്കറിംഗ് ലാബ് (ATL)</h3>
+            <p data-i18n="fac3D">റോബോട്ടിക്സ്, കോഡിംഗ്, നവീകരണ ആശയങ്ങൾ എന്നിവ പ്രോത്സാഹിപ്പിക്കുന്ന കേന്ദ്രം.</p>
         </div>
         <div class="card">
-            <h3>💻 ലിറ്റിൽ കൈറ്റ്സ് ഐ.ടി ലാബ്</h3>
-            <p>മികച്ച കമ്പ്യൂട്ടർ ശൃംഖലയും ഐ.ടി പരിശീലന സൗകര്യങ്ങളും.</p>
+            <h3 data-i18n="fac4T">💻 ലിറ്റിൽ കൈറ്റ്സ് ഐ.ടി ലാബ്</h3>
+            <p data-i18n="fac4D">മികച്ച കമ്പ്യൂട്ടർ ശൃംഖലയും ഐ.ടി പരിശീലന സൗകര്യങ്ങളും.</p>
         </div>
         <div class="card">
-            <h3>📚 വിപുലമായ ലൈബ്രറി</h3>
-            <p>ആയിരക്കണക്കിന് പുസ്തകങ്ങളും റഫറൻസ് ഗ്രന്ഥങ്ങളും അടങ്ങിയ വായനശാല.</p>
+            <h3 data-i18n="fac5T">📚 വിപുലമായ ലൈബ്രറി</h3>
+            <p data-i18n="fac5D">ആയിരക്കണക്കിന് പുസ്തകങ്ങളും റഫറൻസ് ഗ്രന്ഥങ്ങളും അടങ്ങിയ വായനശാല.</p>
         </div>
     </div>
 </section>
 
-<section id="about">
-    <h2 class="section-title">🏫 സ്കൂളിന്റെ പ്രത്യേകതകൾ</h2>
+<section id="about" class="reveal">
+    <h2 class="section-title" data-i18n="secAbout">🏫 സ്കൂളിന്റെ പ്രത്യേകതകൾ</h2>
     <div class="cards">
         <div class="card">
-            <h3>അക്കാദമിക മികവ്</h3>
-            <p>പരീക്ഷകളിൽ മികച്ച വിജയശതമാനവും സ്കോളർഷിപ്പ് പരീക്ഷകളിൽ ഉയർന്ന നേട്ടങ്ങളും.</p>
+            <h3 data-i18n="ab1T">അക്കാദമിക മികവ്</h3>
+            <p data-i18n="ab1D">പരീക്ഷകളിൽ മികച്ച വിജയശതമാനവും സ്കോളർഷിപ്പ് പരീക്ഷകളിൽ ഉയർന്ന നേട്ടങ്ങളും.</p>
         </div>
         <div class="card">
-            <h3>സാങ്കേതിക വിദ്യാഭ്യാസം</h3>
-            <p>പ്രായോഗിക ഐ.ടി വിദ്യാഭ്യാസവും സാങ്കേതിക വികസന പരിപാടികളും.</p>
+            <h3 data-i18n="ab2T">സാങ്കേതിക വിദ്യാഭ്യാസം</h3>
+            <p data-i18n="ab2D">പ്രായോഗിക ഐ.ടി വിദ്യാഭ്യാസവും സാങ്കേതിക വികസന പരിപാടികളും.</p>
         </div>
         <div class="card">
-            <h3>ഭാഷാപഠനം</h3>
-            <p>മലയാളം, ഇംഗ്ലീഷ് മീഡിയങ്ങൾക്ക് പുറമെ അറബിക്, സംസ്കൃതം ഭാഷാപഠന സൗകര്യം.</p>
+            <h3 data-i18n="ab3T">ഭാഷാപഠനം</h3>
+            <p data-i18n="ab3D">മലയാളം, ഇംഗ്ലീഷ് മീഡിയങ്ങൾക്ക് പുറമെ അറബിക്, സംസ്കൃതം ഭാഷാപഠന സൗകര്യം.</p>
         </div>
         <div class="card">
-            <h3>വ്യക്തിത്വ വികസനം</h3>
-            <p>കലാ-കായിക മത്സരങ്ങൾ, സാമൂഹിക സേവനം, നേതൃത്വ പരിശീലനങ്ങൾ എന്നിവ.</p>
+            <h3 data-i18n="ab4T">വ്യക്തിത്വ വികസനം</h3>
+            <p data-i18n="ab4D">കലാ-കായിക മത്സരങ്ങൾ, സാമൂഹിക സേവനം, നേതൃത്വ പരിശീലനങ്ങൾ എന്നിവ.</p>
         </div>
     </div>
 </section>
 
-<section id="history">
-    <h2 class="section-title">📜 സ്കൂളിന്റെ ചരിത്രം</h2>
+<section id="history" class="reveal">
+    <h2 class="section-title" data-i18n="secHistory">📜 സ്കൂളിന്റെ ചരിത്രം</h2>
     <div class="info-box">
-        <p>1954-ൽ മലബാർ ഡിസ്ട്രിക് ബോർഡിന്റെ അംഗീകാരത്തോടെ കല്ലുംപുറം എന്ന സ്ഥലത്ത് ഏകാധ്യാപക വിദ്യാലയമായി പ്രവർത്തനം ആരംഭിച്ച വിദ്യാലയമാണിത്. ശ്രീ. പങ്കജാക്ഷൻ മാസ്റ്ററായിരുന്നു ആദ്യ അധ്യാപകൻ. 1964-ൽ സ്കൂൾ ഇപ്പോഴുള്ള എരഞ്ഞാറ്റിൽ പ്രദേശത്തേക്ക് മാറ്റി സ്ഥാപിച്ചു. പിന്നീട് നാട്ടുകാരുടെയും അധ്യാപകരുടെയും പി.ടി.എയുടെയും സഹകരണത്തോടെ സ്കൂൾ വികസിക്കുകയും ഇന്ന് ഉപജില്ലയിലെ പ്രമുഖ പൊതുവിദ്യാലയമായി മാറുകയും ചെയ്തു.</p>
-        
+        <p data-i18n="histLead">1954-ൽ മലബാർ ഡിസ്ട്രിക് ബോർഡിന്റെ അംഗീകാരത്തോടെ കല്ലുംപുറം എന്ന സ്ഥലത്ത് ഏകാധ്യാപക വിദ്യാലയമായി പ്രവർത്തനം ആരംഭിച്ച വിദ്യാലയമാണിത്. ശ്രീ. പങ്കജാക്ഷൻ മാസ്റ്ററായിരുന്നു ആദ്യ അധ്യാപകൻ. 1964-ൽ സ്കൂൾ ഇപ്പോഴുള്ള എരഞ്ഞാറ്റിൽ പ്രദേശത്തേക്ക് മാറ്റി സ്ഥാപിച്ചു. പിന്നീട് നാട്ടുകാരുടെയും അധ്യാപകരുടെയും പി.ടി.എയുടെയും സഹകരണത്തോടെ സ്കൂൾ വികസിക്കുകയും ഇന്ന് ഉപജില്ലയിലെ പ്രമുഖ പൊതുവിദ്യാലയമായി മാറുകയും ചെയ്തു.</p>
+
         <div id="more-text" style="display: none;">
-            <p>കാവിനടുത്ത് പാറക്കൂട്ടങ്ങൾ കണ്ടതുകൊണ്ടാകാം കാവിലുംപാറ എന്ന പേരിൽ ഈ പ്രദേശം അറിയപ്പെടുന്നത്. കാവിലുംപാറയുടെ സിരാകേന്ദ്രമായ തൊട്ടിൽപ്പാലം പട്ടണത്തിൽ നിന്ന് ഏകദേശം ഒരു കിലോമീറ്ററിനുളളിൽ പ്രകൃതിരമണീയമായ എരഞ്ഞാറ്റിൽ എന്നറിയപ്പെടുന്ന സ്ഥലത്താണ് കാവിലുംപാറ ഗവൺമെൻറ് ഹൈസ്കൂൾ സ്ഥിതി ചെയ്യുന്നത്. കാവിലുംപാറ പഞ്ചായത്തിലെ സാമൂഹിക സാംസ്കാരിക രാഷ്ട്രീയ വിദ്യാഭ്യാസ രംഗങ്ങളിൽ ഈ സരസ്വതീ ക്ഷേത്രം ഗണ്യമായ പങ്ക് വഹിക്കുന്നു.</p>
-            
-            <p>ശ്രീ. പി.ടി. ഭാസ്കരപ്പണിക്കർ ഡിസ്ട്രിക് ബോർഡ് പ്രസിഡൻറായിരിക്കെ സ്വാതന്ത്ര്യ സമര സേനാനിയായിരുന്ന ശ്രീ. എ.വി. കുഞ്ഞിരാമൻ നായരുടെ നിർദേശം അനുസരിച്ച് മലബാർ ഡിസ്ട്രിക് ബോർഡിൻെറ അംഗീകാരത്തോടെ 1954ൽ ഏകാധ്യാപക സ്കൂളായി കല്ലുംപുറം എന്ന സ്ഥലത്ത് ഇന്നത്തെ കാവിലുംപാറ ഗവൺമെൻറ് ഹൈസ്കൂൾ പ്രവർത്തനമാരംഭിച്ചു. തുടക്കത്തിൽ ശ്രീ. കുരിക്കണ്ടി കേളുനമ്പ്യാർ, ചെമ്പോട്ടുമ്മൽ ഗോവിന്ദൻ മാസ്ററർ എന്നിവർ ഈ സ്കൂളിനു വേണ്ട ഭൗതിക സാഹചര്യങ്ങൾ ഒരുക്കിക്കൊടുത്തു. കോഴിക്കോട്ടുകാരനായ ശ്രീ. പങ്കജാക്ഷൻ മാസ്റ്ററായിരുന്നു ആദ്യ അധ്യാപകൻ. ആദ്യ വിദ്യാർത്ഥിയായി ശ്രീ. കുഞ്ഞിപ്പറമ്പത്ത് കുഞ്ഞിരാമൻ സ്കൂളിൽ ചേർന്നു. പ്രഥമ ബാച്ചിൽ 20 വിദ്യാർത്ഥികൾ ഉണ്ടായിരുന്നു. പങ്കജാക്ഷൻ മാസ്റ്റർക്കു ശേഷം ടി. കൃഷ്ണൻ മാസ്റ്റർ, രാഘവൻ മാസ്റ്റർ, നാരായണി ടീച്ചർ, നാണു മാസ്റ്റർ എന്നിവർ ആദ്യകാല അധ്യാപകരിൽ പെടുന്നു. 1 മുതൽ 4 വരെയായിരുന്നു ഇവിടെ ക്ലാസ് നടത്തിയിരുന്നത്.</p>
-            
-            <p>1960ൽ പി.സി. മാധവൻ നമ്പൂതിരി പ്രധാനാധ്യാപകനായി ചുമതലയേററു. 1964ൽ സ്കൂളിനു വേണ്ടി ചേലോട്ട് ഇല്ലത്ത് തമ്പായി എന്നറിയപ്പെടുന്ന വിഷ്ണു നമ്പൂതിരിയിൽ നിന്നും 19 സെൻറ് സ്ഥലം സൗജന്യമായി ലഭിച്ചതിനാൽ സ്കൂൾ കല്ലുംപുറം എന്ന സ്ഥലത്ത് നിന്നും ഇപ്പോൾ സ്ഥിതി ചെയ്യുന്ന എരഞ്ഞാറ്റിൽ എന്ന സ്ഥലത്തേക്ക് മാറ്റി സ്ഥാപിച്ചു. 1966ൽ അന്നത്തെ രക്ഷിതാക്കളും നാട്ടുകാരുമായിരുന്ന സർവ്വശ്രീ. കണ്ണങ്കോട്ട് കണാരൻ, ചൂഴികപ്പളളി ചാത്തു, പുലക്കുന്നുമ്മൽ ചെമ്മേരിക്കണ്ടി കണ്ണൻ, മരുതോറ ഗോപാലൻ നായർ, കല്ലുംപുറത്ത് കുഞ്ഞിരാമൻ നായർ, കെ.ടി. നാരായണൻ നമ്പ്യാർ, എം. കെ. കേളുക്കുറുപ്പ്, മഞ്ചക്കടവത്ത് ഗോവിന്ദക്കുറുപ്പ്, തുണ്ടിയിൽ കുമാരൻ, പാമ്പിനിയിൽ കേളുനായർ തുടങ്ങിയവരുടെ സേവനങ്ങൾ സ്തുത്യർഹമായിരുന്നു.</p>
-            
-            <p>സ്കൂളിൻെറ അഭ്യുദയകാംക്ഷികളുടെ പരിശ്രമഫലമായി 4 ക്ളാസ് മുറികളുള്ള ഓല ഷെഡ്ഡ് നിർമ്മിച്ചു. സ്കൂളിൻെറ പ്രവർത്തനത്തിന് അന്നത്തെ ഉപജില്ലാ വിദ്യാഭ്യാസ ഓഫീസർ ശ്രീ. കുഞ്ഞമ്പുവിൻെറ സഹകരണം എടുത്തുപറയേണ്ടതാണ്. തുടർന്ന് അഞ്ച് മുറികളുള്ള സ്കൂൾ കെട്ടിടം ഡോ. കെ.ജി. അടിയോടി മന്ത്രിയായിരിക്കെ ഉദ്ഘാടനം ചെയ്യുകയുണ്ടായി. യൂ. പി. സ്കൂൾ ആയി ഉയർത്തുവാൻ വേണ്ടി സർവ്വശ്രീ. തുണ്ടിയിൽ കുമാരൻ, എം. കെ. കേളുക്കുറുപ്പ് എന്നീ പി.ടി.എ. പ്രസിഡൻറുമാരും അധ്യാപകരായിരുന്ന പി.സി. മാധവൻ നമ്പൂതിരി, എം.വി. തങ്കച്ചൻ, പി.സി. മധുസൂദനൻ തുടങ്ങിയവരും പരിശ്രമിക്കുകയുണ്ടായി. 5 മുറികളുള്ള കെട്ടിടത്തിനു വേണ്ട മരങ്ങൾ ശ്രീ. ഹരിദാസൻ വൈദ്യർ സംഭാവനയായി നൽകിയതായിരുന്നു.</p>
-            
-            <p>യൂ. പി. സ്കൂൾ ആയി ഉയർത്തുവാൻ വേണ്ടി ചേലോട്ട് ഇല്ലത്ത് സുഭദ്ര അന്തർജനത്തിൽ നിന്നും ഒരു ഏക്കർ സ്ഥലം കൂടി വില കൊടുത്തു വാങ്ങുകയുണ്ടായി. 1978ൽ യൂ. പി. സ്കൂൾ ആയി ഉയർത്തുവാൻ എൻ. കെ. അമ്മത് മാസ്റ്ററുടെയും ബേപ്പൂർ എം.എൽ.എ. ആയിരുന്ന ശ്രീ. എൻ. പി. മൊയ്തീൻെറയും സഹായ സഹകരണങ്ങൾ ലഭിക്കുകയുണ്ടായി. കൂടാതെ മന്ത്രി ബേബി ജോണിൻെറയും സ്ഥലം എം.എൽ.എ. ശ്രീ. കെ.ടി. കണാരൻെറയും സഹായഹസ്തങ്ങൾ ഓർമ്മിക്കത്തക്കതായിരുന്നു.</p>
-            
-            <p>1981ൽ ശ്രീ. സി.ഐ. ഭാനു മാസ്ററർ ഹെഡ്മാസ്റ്ററായി ചാർജെടുത്തു. തുടർന്നുള്ള 15 വർഷത്തോളം സ്കൂളിൻെറ സർവോൻമുഖമായ പുരോഗതിയിൽ ഹെഡ്മാസ്റ്ററായ സി.ഐ. ഭാനു മാസ്റ്ററുടെയും അന്നത്തെ പി.ടി.എ. പ്രസിഡന്റായിരുന്ന എം. കേളുക്കുറുപ്പിൻെറയും സേവനങ്ങൾ എക്കാലവും സ്മരിക്കത്തക്കതായിരുന്നു. ഈ കാലഘട്ടം സ്കൂളിൻെറ സുവർണ്ണ കാലഘട്ടമായിരുന്നു. ഈ കാലഘട്ടത്തിൽ പി.ടി.എ. പ്രസിഡന്റുമാരായിരുന്ന സർവ്വശ്രീ. ചാത്തു നായർ, കുയ്യടി അശോകൻ, പി.ടി.ജോയ്, സുരേഷ് ബാബു, വി.പി. ബാലകൃഷ്ണൻ, എം. ബാലൻ, കുണ്ടുകുളങ്ങര രവീന്ദ്രൻ, ടി. ഒ. രവീന്ദ്രൻ, കുയ്യാലിൽ സുരേഷ് എന്നിവർ ആത്മാർത്ഥമായി സ്കൂളിൻെറ പുരോഗതിക്കു വേണ്ടി പ്രവർത്തിച്ചിട്ടുണ്ട്.</p>
+            <p data-i18n="histP1">കാവിനടുത്ത് പാറക്കൂട്ടങ്ങൾ കണ്ടതുകൊണ്ടാകാം കാവിലുംപാറ എന്ന പേരിൽ ഈ പ്രദേശം അറിയപ്പെടുന്നത്. കാവിലുംപാറയുടെ സിരാകേന്ദ്രമായ തൊട്ടിൽപ്പാലം പട്ടണത്തിൽ നിന്ന് ഏകദേശം ഒരു കിലോമീറ്ററിനുളളിൽ പ്രകൃതിരമണീയമായ എരഞ്ഞാറ്റിൽ എന്നറിയപ്പെടുന്ന സ്ഥലത്താണ് കാവിലുംപാറ ഗവൺമെൻറ് ഹൈസ്കൂൾ സ്ഥിതി ചെയ്യുന്നത്.</p>
+            <p data-i18n="histP2">ശ്രീ. പി.ടി. ഭാസ്കരപ്പണിക്കർ ഡിസ്ട്രിക് ബോർഡ് പ്രസിഡൻറായിരിക്കെ സ്വാതന്ത്ര്യ സമര സേനാനിയായിരുന്ന ശ്രീ. എ.വി. കുഞ്ഞിരാമൻ നായരുടെ നിർദേശം അനുസരിച്ച് മലബാർ ഡിസ്ട്രിക് ബോർഡിൻെറ അംഗീകാരത്തോടെ 1954ൽ ഏകാധ്യാപക സ്കൂളായി കല്ലുംപുറം എന്ന സ്ഥലത്ത് ഇന്നത്തെ കാവിലുംപാറ ഗവൺമെൻറ് ഹൈസ്കൂൾ പ്രവർത്തനമാരംഭിച്ചു.</p>
+            <p data-i18n="histP3">1960ൽ പി.സി. മാധവൻ നമ്പൂതിരി പ്രധാനാധ്യാപകനായി ചുമതലയേററു. 1964ൽ ചേലോട്ട് ഇല്ലത്ത് വിഷ്ണു നമ്പൂതിരിയിൽ നിന്നും ലഭിച്ച സ്ഥലത്ത് സ്കൂൾ എരഞ്ഞാറ്റിൽ പ്രദേശത്തേക്ക് മാറ്റി സ്ഥാപിച്ചു.</p>
+            <p data-i18n="histP4">1978ൽ യു.പി സ്കൂളായി ഉയർന്നു; 1981ൽ ശ്രീ. സി.ഐ. ഭാനു മാസ്റ്റർ ഹെഡ്മാസ്റ്ററായി ചുമതലയേറ്റ കാലഘട്ടം സ്കൂളിന്റെ സുവർണ്ണ കാലഘട്ടമായിരുന്നു.</p>
         </div>
 
-        <button id="read-more-btn" onclick="toggleText()" style="background: none; border: none; color: #0066cc; cursor: pointer; font-weight: bold; margin-top: 10px; padding: 0;">
+        <button id="read-more-btn" type="button" onclick="toggleText()" style="background: none; border: none; color: var(--brand-teal); cursor: pointer; font-weight: 700; margin-top: 12px; padding: 0;">
             Read More...
         </button>
     </div>
 </section>
 
-<script>
-function toggleText() {
-    var moreText = document.getElementById("more-text");
-    var btnText = document.getElementById("read-more-btn");
-
-    if (moreText.style.display === "none") {
-        moreText.style.display = "block";
-        btnText.innerHTML = "Read Less";
-    } else {
-        moreText.style.display = "none";
-        btnText.innerHTML = "Read More...";
-    }
-}
-</script>
-
-
-<section id="clubs">
-    <h2 class="section-title">🚩 പ്രധാന ക്ലബ്ബുകൾ</h2>
+<section id="clubs" class="reveal">
+    <h2 class="section-title" data-i18n="secClubs">🚩 പ്രധാന ക്ലബ്ബുകൾ</h2>
     <div class="cards">
         <div class="card">
-            <h3>👮 സ്റ്റുഡന്റ് പോലീസ് കേഡറ്റ് (SPC)</h3>
-            <p>ക്രമശിക്ഷയും സാമൂഹിക പ്രതിബദ്ധതയും വളർത്തുന്നു.</p>
+            <h3 data-i18n="club1T">👮 സ്റ്റുഡന്റ് പോലീസ് കേഡറ്റ് (SPC)</h3>
+            <p data-i18n="club1D">ക്രമശിക്ഷയും സാമൂഹിക പ്രതിബദ്ധതയും വളർത്തുന്നു.</p>
         </div>
         <div class="card">
-            <h3>⛑ ജൂനിയർ റെഡ് ക്രോസ് (JRC)</h3>
-            <p>ആരോഗ്യ ബോധവത്കരണവും കരുണാർദ്രമായ സേവന പ്രവർത്തനങ്ങളും.</p>
+            <h3 data-i18n="club2T">⛑ ജൂനിയർ റെഡ് ക്രോസ് (JRC)</h3>
+            <p data-i18n="club2D">ആരോഗ്യ ബോധവത്കരണവും കരുണാർദ്രമായ സേവന പ്രവർത്തനങ്ങളും.</p>
         </div>
         <div class="card">
-            <h3>💻 ലിറ്റിൽ കൈറ്റ്സ്</h3>
-            <p>ഡിജിറ്റൽ സാങ്കേതികവിദ്യയിലും ഐ.ടി രംഗത്തും കുട്ടികളുടെ കഴിവുകൾ വികസിപ്പിക്കുന്നു.</p>
+            <h3 data-i18n="club3T">💻 ലിറ്റിൽ കൈറ്റ്സ്</h3>
+            <p data-i18n="club3D">ഡിജിറ്റൽ സാങ്കേതികവിദ്യയിലും ഐ.ടി രംഗത്തും കുട്ടികളുടെ കഴിവുകൾ വികസിപ്പിക്കുന്നു.</p>
         </div>
         <div class="card">
-            <h3>🤝 സ്കൂൾ സോഷ്യൽ സർവീസ് സ്കീം (SSSS)</h3>
-            <p>വിദ്യാർത്ഥികളിൽ സാമൂഹിക സേവന താല്പര്യവും പൊതുനന്മയ്ക്കായുള്ള പങ്കാളിത്തവും വളർത്തുന്നു.</p>
+            <h3 data-i18n="club4T">🤝 സ്കൂൾ സോഷ്യൽ സർവീസ് സ്കീം (SSSS)</h3>
+            <p data-i18n="club4D">വിദ്യാർത്ഥികളിൽ സാമൂഹിക സേവന താല്പര്യവും പൊതുനന്മയ്ക്കായുള്ള പങ്കാളിത്തവും വളർത്തുന്നു.</p>
         </div>
     </div>
 </section>
 
-<section id="training">
-    <h2 class="section-title">🏅 പരിശീലനങ്ങൾ</h2>
+<section id="training" class="reveal">
+    <h2 class="section-title" data-i18n="secTraining">🏅 പരിശീലനങ്ങൾ</h2>
     <div class="cards">
-        <div class="card"><h3>എൻ.എം.എം.എസ് പരിശീലനം</h3></div>
-        <div class="card"><h3>എൽ.എസ്.എസ് / യു.എസ്.എസ് പരിശീലനം</h3></div>
-        <div class="card"><h3>കരാട്ടെ & കായിക പരിശീലനം</h3></div>
-        <div class="card"><h3>ചിത്രരചന പരിശീലനം</h3></div>
-        <div class="card"><h3>വർക്ക് എക്സ്പീരിയൻസ് പരിശീലനം</h3></div>
+        <div class="card"><h3 data-i18n="tr1">എൻ.എം.എം.എസ് പരിശീലനം</h3></div>
+        <div class="card"><h3 data-i18n="tr2">എൽ.എസ്.എസ് / യു.എസ്.എസ് പരിശീലനം</h3></div>
+        <div class="card"><h3 data-i18n="tr3">കരാട്ടെ &amp; കായിക പരിശീലനം</h3></div>
+        <div class="card"><h3 data-i18n="tr4">ചിത്രരചന പരിശീലനം</h3></div>
+        <div class="card"><h3 data-i18n="tr5">വർക്ക് എക്സ്പീരിയൻസ് പരിശീലനം</h3></div>
     </div>
 </section>
 
-<section id="achievements">
-    <h2 class="section-title">🏆 നേട്ടങ്ങൾ</h2>
+<section id="achievements" class="reveal">
+    <h2 class="section-title" data-i18n="secAchievements">🏆 നേട്ടങ്ങൾ</h2>
     <div class="cards">
         <div class="card">
-            <h3>ഉയർന്ന വിജയശതമാനം</h3>
-            <p>എസ്.എസ്.എൽ.സി പരീക്ഷകളിൽ തുടർച്ചയായി മികച്ച വിജയം.</p>
+            <h3 data-i18n="ach1T">ഉയർന്ന വിജയശതമാനം</h3>
+            <p data-i18n="ach1D">എസ്.എസ്.എൽ.സി പരീക്ഷകളിൽ തുടർച്ചയായി മികച്ച വിജയം.</p>
         </div>
         <div class="card">
-            <h3>മികച്ച ലിറ്റിൽ കൈറ്റ്സ് യൂണിറ്റ്</h3>
-            <p>ഐ.ടി മേഖലയിലെ മികവിന് ഉപജില്ലാതല അംഗീകാരങ്ങൾ.</p>
+            <h3 data-i18n="ach2T">മികച്ച ലിറ്റിൽ കൈറ്റ്സ് യൂണിറ്റ്</h3>
+            <p data-i18n="ach2D">ഐ.ടി മേഖലയിലെ മികവിന് ഉപജില്ലാതല അംഗീകാരങ്ങൾ.</p>
         </div>
         <div class="card">
-            <h3>കലാ-കായിക നേട്ടങ്ങൾ</h3>
-            <p>കലാകായിക മേളകളിൽ വിവിധ തലങ്ങളിൽ ലഭിച്ച നേട്ടങ്ങൾ.</p>
+            <h3 data-i18n="ach3T">കലാ-കായിക നേട്ടങ്ങൾ</h3>
+            <p data-i18n="ach3D">കലാകായിക മേളകളിൽ വിവിധ തലങ്ങളിൽ ലഭിച്ച നേട്ടങ്ങൾ.</p>
         </div>
     </div>
 </section>
 
-<section id="notice">
-    <h2 class="section-title">📢 നോട്ടീസ് ബോർഡ്</h2>
+<section id="notice" class="reveal">
+    <h2 class="section-title" data-i18n="secNotice">📢 നോട്ടീസ് ബോർഡ്</h2>
     <div class="info-box">
-        <p>സ്കൂളിന്റെ പ്രധാന അറിയിപ്പുകൾ, പരീക്ഷാ തീയതികൾ, ഔദ്യോഗിക പരിപാടികൾ എന്നിവ ഈ വിഭാഗത്തിൽ ലഭ്യമാക്കുന്നതാണ്.</p>
+        <p data-i18n="noticeBody">സ്കൂളിന്റെ പ്രധാന അറിയിപ്പുകൾ, പരീക്ഷാ തീയതികൾ, ഔദ്യോഗിക പരിപാടികൾ എന്നിവ ഈ വിഭാഗത്തിൽ ലഭ്യമാക്കുന്നതാണ്.</p>
     </div>
 </section>
 
-<section id="location">
-    <h2 class="section-title">📍 സ്കൂൾ ലൊക്കേഷൻ</h2>
-    <iframe src="https://www.google.com/maps?q=Kavilumpara&output=embed"></iframe>
+<section id="location" class="reveal">
+    <h2 class="section-title" data-i18n="secLocation">📍 സ്കൂൾ ലൊക്കേഷൻ</h2>
+    <iframe src="https://www.google.com/maps?q=Kavilumpara&output=embed" loading="lazy" title="GHS Kavilumpara Map"></iframe>
+    <div class="map-actions">
+        <a class="map-btn" href="https://maps.app.goo.gl/VQLjPiDVSCCEv6NR8?g_st=aw" target="_blank" rel="noopener noreferrer" data-i18n="openMapBtn">🗺 Google Maps-ൽ തുറക്കുക</a>
+    </div>
 </section>
 
-<section id="contact">
-    <h2 class="section-title">📞 ബന്ധപ്പെടാൻ</h2>
+<section id="contact" class="reveal">
+    <h2 class="section-title" data-i18n="secContact">📞 ബന്ധപ്പെടാൻ</h2>
     <div class="info-box contact-info">
-        <p><strong>ഫോൺ:</strong> 0496 2564436</p>
-        
-        <p><strong>ഇമെയിൽ:</strong> ghskavilumpara@gmail.com</p>
-        <p><strong>വിലാസം:</strong> ഗവൺമെന്റ് ഹൈസ്കൂൾ കാവിലുംപാറ, കാവിലുംപാറ പി.ഒ, കോഴിക്കോട് - 673513</p>
+        <p><strong data-i18n="lblPhone">ഫോൺ:</strong> <a href="tel:+914962564436">0496 2564436</a></p>
+        <p><strong data-i18n="lblEmail">ഇമെയിൽ:</strong> <a href="mailto:ghskavilumpara@gmail.com">ghskavilumpara@gmail.com</a></p>
+        <p><strong data-i18n="lblAddress">വിലാസം:</strong> <span data-i18n="valAddress">ഗവൺമെന്റ് ഹൈസ്കൂൾ കാവിലുംപാറ, കാവിലുംപാറ പി.ഒ, കോഴിക്കോട് - 673513</span></p>
     </div>
-</section>.
-<h3>സ്കൂൾ വിക്കിയിലേക്കുള്ള നേരിട്ടുള്ള ലിങ്ക്</h3>
-<a href="https://schoolwiki.in/%E0%B4%9C%E0%B4%BF.%E0%B4%8E%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B5%8D.%E0%B4%8E%E0%B4%B8%E0%B5%8D._%E0%B4%95%E0%B4%BE%E0%B4%B5%E0%B4%BF%E0%B4%B2%E0%B5%81%E0%B4%82%E0%B4%AA%E0%B4%BE%E0%B4%B1" target="_blank">GHS Kavilumpara School Wiki</a>
-<div id="ai-chat-container" style="max-width: 420px; margin: 20px auto; border: 1px solid #dcdcdc; border-radius: 12px; padding: 16px; font-family: sans-serif; box-shadow: 0 4px 12px rgba(0,0,0,0.08); background: #ffffff;">
-  <h3 style="margin: 0 0 12px 0; color: #1a73e8; text-align: center; font-size: 18px;">GHS Kavilumpara Assistant 🤖</h3>
-  
-  <div id="chat-box" style="height: 280px; overflow-y: auto; border: 1px solid #f0f0f0; padding: 10px; margin-bottom: 12px; border-radius: 8px; background: #f9f9f9; display: flex; flex-direction: column; gap: 8px;">
-    <div style="background: #e8f0fe; padding: 8px 12px; border-radius: 8px; max-width: 85%; align-self: flex-start; color: #1f1f1f; font-size: 14px;">
-      നമസ്കാരം! ജി.എച്ച്.എസ്. കാവിലുംപാറ സ്കൂളിനെക്കുറിച്ചുള്ള വിവരങ്ങൾ ചോദിക്കൂ.
-    </div>
-  </div>
+</section>
 
-  <div style="display: flex; gap: 6px;">
-    <input type="text" id="user-input" placeholder="ചോദ്യം ചോദിക്കൂ..." onkeypress="handleKeyPress(event)" style="flex: 1; padding: 10px; border: 1px solid #ccc; border-radius: 6px; outline: none; font-size: 14px;">
-    <button onclick="askBot()" style="padding: 10px 16px; background-color: #1a73e8; color: white; border: none; border-radius: 6px; cursor: pointer; font-weight: bold;">Ask</button>
-  </div>
+<div class="wiki-box reveal">
+    <h3 data-i18n="wikiHeading">സ്കൂൾ വിക്കിയിലേക്കുള്ള നേരിട്ടുള്ള ലിങ്ക്</h3>
+    <a href="https://schoolwiki.in/%E0%B4%9C%E0%B4%BF.%E0%B4%8E%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B5%8D.%E0%B4%8E%E0%B4%B8%E0%B5%8D._%E0%B4%95%E0%B4%BE%E0%B4%B5%E0%B4%BF%E0%B4%B2%E0%B5%81%E0%B4%82%E0%B4%AA%E0%B4%BE%E0%B4%B1" target="_blank" rel="noopener noreferrer">GHS Kavilumpara School Wiki</a>
 </div>
 
-<script>
-// വെബ്‌സൈറ്റിലെ മുഴുവൻ വിവരങ്ങളും അടിസ്ഥാനമാക്കിയുള്ള ഡാറ്റാബേസ്
-const knowledgeBase = [
-    { 
-        patterns: ["Hai", "hello", "നമസ്കാരം","ഹായ്"], 
-        answer : [" നമസ്കാരം ജി എച്ച് എസ് കാവിലും പാറയെ കുറിച്ച് എന്താണ് ചോദിക്കാനുള്ളത്"] } 
-    {
-    patterns: ["പേര്", "സ്കൂളിന്റെ പേര്", "സ്കൂൾ"],
-    answer: "ജി.എച്ച്.എസ്. കാവിലുംപാറ (GHS Kavilumpara)."
-  },
-  {
-    patterns: ["എന്ന്", "എപ്പോഴാണ്", "ആരംഭിച്ചു", "തുടങ്ങി", "സ്ഥാപിച്ചു", "പ്രവർത്തനം", "വർഷം"],
-    answer: "ജി.എച്ച്.എസ്. കാവിലുംപാറ 1954-ലാണ് പ്രവർത്തനം ആരംഭിച്ചത്."
-  },
-  {
-    patterns: ["സ്ഥലം", "എവിടെ", "വിലാസം", "സ്ഥിതി"],
-    answer: "കോഴിക്കോട് ജില്ലയിലെ കവിലുംപാറ പഞ്ചായത്തിലാണ് ഈ സ്കൂൾ സ്ഥിതി ചെയ്യുന്നത്."
-  },
-  {
-    patterns: ["പഞ്ചായത്ത്"],
-    answer: "കവിലുംപാറ പഞ്ചായത്ത്."
-  },
-  {
-    patterns: ["ഉപജില്ല", "സബ്‌ഡിവിഷൻ", "സബ് ഡിസ്ട്രിക്റ്റ്"],
-    answer: "കുന്നുമ്മൽ ഉപജില്ല (Kunnummal Sub-District)."
-  },
-  {
-    patterns: ["വിദ്യാഭ്യാസ ജില്ല", "റവന്യൂ ജില്ല", "ജില്ല"],
-    answer: "കോഴിക്കോട് റവന്യൂ വിദ്യാഭ്യാസ ജില്ല."
-  },
-  {
-    patterns: ["ഏത് സ്കൂൾ", "ടൈപ്പ്", "വിഭാഗം", "ഹൈസ്കൂൾ", "ഹയർ സെക്കൻഡറി"],
-    answer: "ഇതൊരു ഹൈസ്കൂൾ (High School) ആണ്."
-  },
-  {
-    patterns: ["ക്ലാസുകൾ", "ഏതൊക്കെ ക്ലാസ്", "പഠനം"],
-    answer: "8, 9, 10 ക്ലാസുകളാണ് (ഹൈസ്കൂൾ വിഭാഗം) ഈ സ്കൂളിലുള്ളത്."
-  },
-  {
-    patterns: ["ഹലോ", "ഹായ്", "നമസ്കാരം"],
-    answer: "നമസ്കാരം! GHS കാവിലുംപാറ സ്കൂളിനെക്കുറിച്ച് എന്താണ് അറിയേണ്ടത്?"
-  }
-];
-
-function handleKeyPress(event) {
-  if (event.key === "Enter") askBot();
-}
-
-function askBot() {
-  const inputEl = document.getElementById("user-input");
-  const chatBox = document.getElementById("chat-box");
-  const text = inputEl.value.trim();
-
-  if (!text) return;
-
-  chatBox.innerHTML += `
-    <div style="background: #1a73e8; color: white; padding: 8px 12px; border-radius: 8px; max-width: 85%; align-self: flex-end; font-size: 14px;">
-      ${text}
-    </div>`;
-
-  inputEl.value = "";
-  chatBox.scrollTop = chatBox.scrollHeight;
-
-  const cleanQuery = text.toLowerCase();
-  let bestMatch = null;
-  let maxMatches = 0;
-
-  for (const item of knowledgeBase) {
-    let score = 0;
-    for (const pattern of item.patterns) {
-      if (cleanQuery.includes(pattern)) {
-        score++;
-      }
-    }
-    if (score > maxMatches) {
-      maxMatches = score;
-      bestMatch = item.answer;
-    }
-  }
-
-  const reply = maxMatches > 0 
-    ? bestMatch 
-    : "ക്ഷമിക്കണം, ഈ ചോദ്യത്തിനുള്ള ഉത്തരം ലഭ്യമല്ല. സ്കൂൾ തുടങ്ങിയ വർഷം, ഉപജില്ല, പഞ്ചായത്ത് തുടങ്ങിയ വിവരങ്ങൾ ചോദിക്കൂ.";
-
-  setTimeout(() => {
-    chatBox.innerHTML += `
-      <div style="background: #e8f0fe; padding: 8px 12px; border-radius: 8px; max-width: 85%; align-self: flex-start; color: #1f1f1f; font-size: 14px;">
-        ${reply}
-      </div>`;
-    chatBox.scrollTop = chatBox.scrollHeight;
-  }, 250);
-}
-</script>
- 
-
 <footer>
-    <h3>GHS Kavilumpara official website</h3>
-    
+    <h3 data-i18n="ftTitle">GHS Kavilumpara official website</h3>
+    <p class="legal-note" data-i18n="legalNote">Notice: School information, media assets, and credits are provided for educational reference. Direct inquiries may be made via the listed phone or email.</p>
+
     <div class="credit-box">
-        <p class="credit">💻Designed & Developed by NAYANTHEJ.S.</p>
-        <p>LITTLE KITES UNIT GHS KAVILUMPARA</p>
+        <p class="credit-label">Designed &amp; Developed By</p>
+        <a class="credit-name" href="https://github.com/nayanthej-s" target="_blank" rel="noopener noreferrer">NAYANTHEJ.S</a>
+        <p class="credit-unit" data-i18n="ftUnit">LITTLE KITES UNIT GHS KAVILUMPARA</p>
     </div>
 
-    <p class="copyright">Copyright © GHS Kavilumpara. All Rights Reserved.</p>
+    <p class="copyright" data-i18n="ftCopyright">Copyright © GHS Kavilumpara. All Rights Reserved.</p>
 </footer>
+
+<script>
+const translations = {
+    en: {
+        pageTitle: "GHS Kavilumpara",
+        logoAlt: "School Logo",
+        photoAlt: "School Photo",
+        schoolTitle: "GHS Kavilumpara",
+        schoolFullName: "Government High School Kavilumpara",
+        establishedLine: "Established : 1954",
+        navDetails: "Details",
+        navAdmin: "Administration",
+        navFacilities: "Facilities",
+        navAbout: "Highlights",
+        navHistory: "History",
+        navClubs: "Clubs",
+        navTraining: "Training",
+        navAchievements: "Achievements",
+        navNotice: "Notice",
+        navLocation: "Location",
+        navContact: "Contact",
+        tickerLabel: "📢 Updates:",
+        tickerText: "🎉 100% pass in 2025-26 SSLC!  •  🏆 Second Place in District YIP!  •  🎭 LP Section Second Runner-Up at Kunnummal Sub-District School Kalolsavam!  •  🛠️ UP Section Second Place at Kunnummal Sub-District Work Experience Fair!  •  🏅 Strong sub-district results in INSPIRE Award, NMMS, USS, and LSS!  •  ✨ Admissions and academic activities are underway.",
+        heroTitle: "Pride of Public Education in Kerala",
+        heroDesc: "Serving since 1954, GHS Kavilumpara offers an academic environment and modern learning facilities for students.",
+        statStudents: "Students",
+        statStaff: "Teachers & Staff",
+        statRooms: "Hi-Tech Classrooms",
+        statDigital: "Digital Access",
+        secDetails: "📚 School Details",
+        thItem: "Field",
+        thDetail: "Details",
+        lblName: "School Name",
+        valName: "Government High School Kavilumpara",
+        lblPlace: "Place",
+        valPlace: "Kavilumpara, Kozhikode District",
+        lblPin: "PIN Code",
+        lblEst: "Established",
+        valEst: "1 June 1954",
+        lblSchoolCode: "School Code",
+        lblUdise: "UDISE Code",
+        lblEduDist: "Educational District",
+        valEduDist: "Vadakara",
+        lblSubDist: "Sub-District",
+        valSubDist: "Kunnummal",
+        lblPanchayat: "Panchayat",
+        valPanchayat: "Kavilumpara",
+        lblSections: "Sections",
+        valSections: "LP, UP, High School (Classes 1 to 10)",
+        lblMedium: "Medium",
+        valMedium: "Malayalam, English",
+        secAdmin: "👨‍🏫 Administration",
+        roleHm: "Headmistress",
+        nameHm: "Sreeja P E",
+        rolePta: "PTA President",
+        namePta: "Saritha Subash K T K",
+        roleSa: "Senior Assistant",
+        nameSa: "Dineshan Kottarathil",
+        roleSmc: "SMC Chairperson",
+        nameSmc: "Jayan Pookkad",
+        secFacilities: "💻 Modern Facilities",
+        fac1T: "🖥 50+ Hi-Tech Classrooms",
+        fac1D: "Classrooms equipped with projectors and smart boards.",
+        fac2T: "🧪 Science & Hi-Tech Labs",
+        fac2D: "Practical labs for Physics, Chemistry, and Biology.",
+        fac3T: "🤖 Atal Tinkering Lab (ATL)",
+        fac3D: "Space for robotics, coding, and student innovation.",
+        fac4T: "💻 Little KITES IT Lab",
+        fac4D: "Networked computers and IT training support.",
+        fac5T: "📚 Library",
+        fac5D: "Books and reference collections for students.",
+        secAbout: "🏫 Highlights",
+        ab1T: "Academic Excellence",
+        ab1D: "Consistent exam outcomes and scholarship achievements.",
+        ab2T: "Tech Education",
+        ab2D: "Hands-on IT learning and technical programs.",
+        ab3T: "Languages",
+        ab3D: "Malayalam and English media along with Arabic and Sanskrit.",
+        ab4T: "Personality Growth",
+        ab4D: "Arts, sports, service activities, and leadership.",
+        secHistory: "📜 School History",
+        histLead: "Started in 1954 as a single-teacher school at Kallumpuram with Malabar District Board approval, and relocated to Eranjattil in 1964.",
+        histP1: "Located near Thottilpalam in Eranjattil, the school has played an active role in local education and culture.",
+        histP2: "Sri Pankajakshan Master was the first teacher, guiding the initial batch of students.",
+        histP3: "In 1960 P.C. Madhavan Namboodiri became Headmaster, followed by the 1964 move to Eranjattil.",
+        histP4: "Upgraded to UP in 1978, with strong growth during Sri C.I. Bhanu Master's tenure from 1981.",
+        secClubs: "🚩 Key Clubs",
+        club1T: "👮 Student Police Cadet (SPC)",
+        club1D: "Builds discipline and civic responsibility.",
+        club2T: "⛑ Junior Red Cross (JRC)",
+        club2D: "Health awareness and compassionate service.",
+        club3T: "💻 Little KITES",
+        club3D: "Digital media, coding, and IT skills.",
+        club4T: "🤝 School Social Service Scheme (SSSS)",
+        club4D: "Community service and public participation.",
+        secTraining: "🏅 Training Programs",
+        tr1: "NMMS Coaching",
+        tr2: "LSS / USS Coaching",
+        tr3: "Karate & Sports Training",
+        tr4: "Drawing & Painting",
+        tr5: "Work Experience Training",
+        secAchievements: "🏆 Achievements",
+        ach1T: "High Pass Rate",
+        ach1D: "Strong SSLC results over consecutive years.",
+        ach2T: "Little KITES Unit",
+        ach2D: "Sub-district recognition in IT activities.",
+        ach3T: "Arts & Sports",
+        ach3D: "Recognitions across school festivals and meets.",
+        secNotice: "📢 Notice Board",
+        noticeBody: "Official announcements, exam schedules, and event notices are posted here.",
+        secLocation: "📍 School Location",
+        openMapBtn: "🗺 Open in Google Maps",
+        secContact: "📞 Contact",
+        lblPhone: "Phone:",
+        lblEmail: "Email:",
+        lblAddress: "Address:",
+        valAddress: "Government High School Kavilumpara, Kavilumpara P.O, Kozhikode - 673513",
+        wikiHeading: "Direct School Wiki Link",
+        ftTitle: "GHS Kavilumpara official website",
+        legalNote: "Notice: School information, media assets, and credits are provided for educational reference. Direct inquiries may be made via the listed phone or email.",
+        ftUnit: "LITTLE KITES UNIT GHS KAVILUMPARA",
+        ftCopyright: "Copyright © GHS Kavilumpara. All Rights Reserved."
+    }
+};
+
+const mlBackup = { pageTitle: document.title, alts: {} };
+document.querySelectorAll("[data-i18n]").forEach((el) => {
+    mlBackup[el.dataset.i18n] = el.textContent;
+});
+document.querySelectorAll("[data-i18n-alt]").forEach((el) => {
+    mlBackup.alts[el.dataset.i18nAlt] = el.alt;
+});
+
+let isEnglish = false;
+const langSwitch = document.getElementById("langSwitch");
+
+function setLanguage(en) {
+    isEnglish = en;
+    document.documentElement.lang = en ? "en" : "ml";
+    document.title = en ? translations.en.pageTitle : mlBackup.pageTitle;
+    langSwitch.textContent = en ? "MAL" : "ENG";
+
+    document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.dataset.i18n;
+        el.textContent = en ? (translations.en[key] || mlBackup[key]) : mlBackup[key];
+    });
+
+    document.querySelectorAll("[data-i18n-alt]").forEach((el) => {
+        const key = el.dataset.i18nAlt;
+        el.alt = en ? (translations.en[key] || mlBackup.alts[key]) : mlBackup.alts[key];
+    });
+}
+
+langSwitch.addEventListener("click", () => setLanguage(!isEnglish));
+
+function toggleText() {
+    const moreText = document.getElementById("more-text");
+    const btnText = document.getElementById("read-more-btn");
+    const open = moreText.style.display === "none";
+    moreText.style.display = open ? "block" : "none";
+    btnText.textContent = open ? "Read Less" : "Read More...";
+}
+
+const revealEls = document.querySelectorAll(".reveal");
+if ("IntersectionObserver" in window) {
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.12, rootMargin: "0px 0px -30px 0px" });
+
+    revealEls.forEach((el) => observer.observe(el));
+} else {
+    revealEls.forEach((el) => el.classList.add("is-visible"));
+}
+</script>
 
 </body>
 </html>
