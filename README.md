@@ -3,7 +3,6 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="google-site-verification" content="ZoW5OV-dSNMAKUj4zlpvcZRP35RgVwN0Vd32x4PWJ_Y" />
 <title data-i18n="pageTitle">ജി.എച്ച്.എസ് കാവിലുംപാറ</title>
 
 <!-- SEO & Google Indexing Metadata (Visual layout unchanged) -->
@@ -600,6 +599,7 @@ footer h3 {
     }
 }
 </style>
+<meta name="google-site-verification" content="ZoW5OV-dSNMAKUj4zlpvcZRP35RgVwN0Vd32x4PWJ_Y" />
 </head>
 
 <body>
