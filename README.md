@@ -1,9 +1,9 @@
-# GHS-KAVILUMPARA-
 <!DOCTYPE html>
 <html lang="ml">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="google-site-verification" content="ZoW5OV-dSNMAKUj4zlpvcZRP35RgVwN0Vd32x4PWJ_Y" />
 <title data-i18n="pageTitle">ജി.എച്ച്.എസ് കാവിലുംപാറ</title>
 
 <!-- SEO & Google Indexing Metadata (Visual layout unchanged) -->
@@ -12,7 +12,7 @@
 <meta name="creator" content="NAYANTHEJ.S (nayanthej-s)" />
 <meta name="copyright" content="NAYANTHEJ.S" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
-<link rel="canonical" href="https://github.com/nayanthej-s" />
+<link rel="canonical" href="https://nayanthej-s.github.io/GHS-KAVILUMPARA-/" />
 <link rel="author" href="https://github.com/nayanthej-s" />
 
 <script type="application/ld+json">
